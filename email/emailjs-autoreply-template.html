@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>Thanks for your message, {{name}}</title>
+<link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body style="margin:0;padding:0;background:#F6F1EA;">
+  <!-- Preheader (shows in the inbox preview line) -->
+  <div style="display:none;max-height:0;overflow:hidden;opacity:0;">Your message reached me. I'll get back to you soon.</div>
+
+  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#F6F1EA;">
+    <tr>
+      <td align="center" style="padding:32px 16px;">
+        <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="max-width:600px;font-family:'Josefin Sans',Segoe UI,Helvetica,Arial,sans-serif;">
+
+          <!-- Header -->
+          <tr>
+            <td align="center" style="background:#6347C9;background-image:linear-gradient(120deg,#6347C9 0%,#8B4FD0 45%,#B83A72 100%);border-radius:24px 24px 0 0;padding:40px 36px 36px;">
+              <table role="presentation" cellpadding="0" cellspacing="0" border="0">
+                <tr>
+                  <td align="center" valign="middle" width="64" height="64" style="width:64px;height:64px;border-radius:999px;background:rgba(255,255,255,.18);border:2px solid rgba(255,255,255,.55);color:#ffffff;font-size:30px;line-height:60px;font-weight:700;">&#10003;</td>
+                </tr>
+              </table>
+              <h1 style="margin:20px 0 0;font-size:28px;line-height:1.25;color:#ffffff;font-weight:700;">Message received!</h1>
+              <p style="margin:10px 0 0;font-size:16px;color:rgba(255,255,255,.88);">Thanks for getting in touch, {{name}}.</p>
+            </td>
+          </tr>
+
+          <!-- Body -->
+          <tr>
+            <td style="background:#ffffff;padding:32px 36px 8px;">
+              <p style="margin:0 0 16px;font-size:16px;line-height:1.7;color:#3A3555;">Hi {{name}},</p>
+              <p style="margin:0 0 16px;font-size:16px;line-height:1.7;color:#3A3555;">Your message has reached my inbox. I read every enquiry personally and usually reply within a day. Here's a copy of what you sent:</p>
+
+              <!-- Copy of their message -->
+              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#F7F4FF;border:1px solid #E9E2FF;border-radius:16px;margin:8px 0 28px;">
+                <tr>
+                  <td style="padding:20px 22px;">
+                    <p style="margin:0;font-size:12px;letter-spacing:1px;text-transform:uppercase;color:#8A84A3;font-weight:600;">Subject</p>
+                    <p style="margin:4px 0 16px;font-size:16px;color:#272340;font-weight:600;">{{subject}}</p>
+                    <p style="margin:0;font-size:12px;letter-spacing:1px;text-transform:uppercase;color:#8A84A3;font-weight:600;">Mobile</p>
+                    <p style="margin:4px 0 16px;font-size:16px;color:#272340;font-weight:600;">{{phone}}</p>
+                    <p style="margin:0;font-size:12px;letter-spacing:1px;text-transform:uppercase;color:#8A84A3;font-weight:600;">Message</p>
+                    <div style="margin:6px 0 0;font-size:15px;line-height:1.7;color:#3A3555;white-space:pre-wrap;">{{message}}</div>
+                  </td>
+                </tr>
+              </table>
+
+              <p style="margin:0 0 6px;font-size:16px;line-height:1.7;color:#3A3555;">Talk soon,</p>
+              <p style="margin:0 0 28px;font-size:18px;line-height:1.4;color:#272340;font-weight:700;">Ahamed Razeen<br><span style="font-size:14px;font-weight:400;color:#8A84A3;">Senior UI Developer &amp; UI/UX Designer</span></p>
+            </td>
+          </tr>
+
+          <!-- Footer -->
+          <tr>
+            <td style="background:#ffffff;border-top:1px solid #F0ECF7;border-radius:0 0 24px 24px;padding:18px 36px 24px;">
+              <p style="margin:0;font-size:13px;line-height:1.6;color:#8A84A3;">You're receiving this because you used the contact form on my portfolio on {{sent_at}}. Need to add something? Just reply to this email.</p>
+            </td>
+          </tr>
+
+        </table>
+      </td>
+    </tr>
+  </table>
+</body>
+</html>

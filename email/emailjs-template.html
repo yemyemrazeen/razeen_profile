@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>New enquiry from {{name}}</title>
+<link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body style="margin:0;padding:0;background:#F6F1EA;">
+  <!-- Preheader (shows in the inbox preview line) -->
+  <div style="display:none;max-height:0;overflow:hidden;opacity:0;">{{name}} sent a message from your portfolio: {{subject}}</div>
+
+  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#F6F1EA;">
+    <tr>
+      <td align="center" style="padding:32px 16px;">
+        <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="max-width:600px;font-family:'Josefin Sans',Segoe UI,Helvetica,Arial,sans-serif;">
+
+          <!-- Header -->
+          <tr>
+            <td style="background:#6347C9;background-image:linear-gradient(120deg,#6347C9 0%,#8B4FD0 45%,#B83A72 100%);border-radius:24px 24px 0 0;padding:36px 36px 32px;">
+              <p style="margin:0 0 10px;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:rgba(255,255,255,.78);font-weight:600;">Portfolio · New enquiry</p>
+              <h1 style="margin:0;font-size:28px;line-height:1.25;color:#ffffff;font-weight:700;">{{subject}}</h1>
+              <p style="margin:12px 0 0;font-size:15px;color:rgba(255,255,255,.85);">from <strong style="color:#ffffff;">{{name}}</strong></p>
+            </td>
+          </tr>
+
+          <!-- Body -->
+          <tr>
+            <td style="background:#ffffff;padding:32px 36px 8px;">
+              <!-- Sender card -->
+              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#F7F4FF;border:1px solid #E9E2FF;border-radius:16px;">
+                <tr>
+                  <td style="padding:18px 20px;">
+                    <p style="margin:0;font-size:12px;letter-spacing:1px;text-transform:uppercase;color:#8A84A3;font-weight:600;">Name</p>
+                    <p style="margin:4px 0 14px;font-size:16px;color:#272340;font-weight:600;">{{name}}</p>
+                    <p style="margin:0;font-size:12px;letter-spacing:1px;text-transform:uppercase;color:#8A84A3;font-weight:600;">Email</p>
+                    <p style="margin:4px 0 14px;font-size:16px;"><a href="mailto:{{email}}" style="color:#6347C9;text-decoration:none;font-weight:600;">{{email}}</a></p>
+                    <p style="margin:0;font-size:12px;letter-spacing:1px;text-transform:uppercase;color:#8A84A3;font-weight:600;">Mobile</p>
+                    <p style="margin:4px 0 0;font-size:16px;"><a href="tel:{{phone_link}}" style="color:#6347C9;text-decoration:none;font-weight:600;">{{phone}}</a></p>
+                  </td>
+                </tr>
+              </table>
+
+              <!-- Message -->
+              <p style="margin:28px 0 10px;font-size:12px;letter-spacing:1px;text-transform:uppercase;color:#8A84A3;font-weight:600;">Message</p>
+              <div style="font-size:16px;line-height:1.7;color:#3A3555;white-space:pre-wrap;border-left:3px solid #C8B7FB;padding:2px 0 2px 18px;">{{message}}</div>
+
+              <!-- Reply button -->
+              <table role="presentation" cellpadding="0" cellspacing="0" border="0" style="margin:32px 0 28px;">
+                <tr>
+                  <td style="border-radius:999px;background:#6347C9;background-image:linear-gradient(120deg,#6347C9 0%,#B83A72 100%);">
+                    <a href="mailto:{{email}}?subject=Re:%20{{subject}}" style="display:inline-block;padding:14px 28px;font-size:15px;font-weight:700;color:#ffffff;text-decoration:none;border-radius:999px;">Reply to {{name}} &rarr;</a>
+                  </td>
+                  <td width="10" style="width:10px;"></td>
+                  <td style="border-radius:999px;border:1.5px solid #D9CFFF;background:#ffffff;">
+                    <a href="https://wa.me/{{phone_wa}}" style="display:inline-block;padding:12.5px 24px;font-size:15px;font-weight:700;color:#6347C9;text-decoration:none;border-radius:999px;">WhatsApp</a>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- Footer -->
+          <tr>
+            <td style="background:#ffffff;border-top:1px solid #F0ECF7;border-radius:0 0 24px 24px;padding:18px 36px 24px;">
+              <p style="margin:0;font-size:13px;line-height:1.6;color:#8A84A3;">Sent {{sent_at}} from <a href="{{page}}" style="color:#8A84A3;">your portfolio contact form</a>.</p>
+            </td>
+          </tr>
+
+        </table>
+      </td>
+    </tr>
+  </table>
+</body>
+</html>

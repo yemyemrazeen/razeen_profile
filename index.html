@@ -1,0 +1,839 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ahamed Razeen — Senior UI Developer | UI/UX Designer | Frontend Developer</title>
+<meta name="description" content="Ahamed Razeen is a Senior UI Developer, UI/UX Designer and Frontend Developer based in Chennai, designing and building responsive, accessible interfaces with Figma, React and Tailwind CSS.">
+<meta name="author" content="Ahamed Razeen">
+<meta name="theme-color" content="#FFF9F2">
+<link rel="canonical" href="https://www.razeen.in/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Ahamed Razeen — Senior UI Developer & UI/UX Designer">
+<meta property="og:description" content="Designing digital experiences. Building powerful interfaces.">
+<meta property="og:url" content="https://www.razeen.in/">
+<meta property="og:image" content="assets/img/brand/razeen-logo.png">
+<meta name="twitter:card" content="summary">
+<link rel="icon" type="image/png" href="assets/img/brand/razeen-mark.png">
+<link rel="stylesheet" href="assets/css/styles.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Ahamed Razeen","jobTitle":"Senior UI Developer","url":"https://www.razeen.in/","email":"mailto:yem.yem.razeen@gmail.com","address":{"@type":"PostalAddress","addressLocality":"Chennai","addressCountry":"IN"},"alumniOf":[{"@type":"CollegeOrUniversity","name":"St Joseph's College of Engineering, Anna University"},{"@type":"CollegeOrUniversity","name":"Aditanar College of Arts and Science, Manonmaniam Sundaranar University"}],"sameAs":["https://www.linkedin.com/in/ahamed-razeen-00747114a/","https://www.facebook.com/ahamed.razeen.56/"],"knowsAbout":["Figma","Adobe XD","Adobe Photoshop","Adobe Illustrator","HTML5","CSS3","SASS","JavaScript","React","Tailwind CSS","Bootstrap","jQuery","UI/UX Design","Responsive Web Design","Frontend Development","Component-based UI Development","Cross-browser Compatibility","Enterprise UI Development","Claude AI","Cursor AI","ChatGPT"]}
+</script>
+<!-- Motion flags: content stays visible if JavaScript or animations fail to load -->
+<script>(function(r){r.classList.add('js');if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches){r.classList.add('motion');setTimeout(function(){if(!r.classList.contains('motion-ready'))r.classList.add('motion-fail');},3500);}})(document.documentElement);</script>
+<script defer src="assets/js/icons.js"></script>
+<script defer src="assets/js/vendor/gsap.min.js"></script>
+<script defer src="assets/js/vendor/ScrollTrigger.min.js"></script>
+<script defer src="assets/js/main.js"></script>
+<script defer src="assets/js/motion.js"></script>
+</head>
+<body class="font-sans text-ink antialiased">
+<a href="#main" class="skip-link">Skip to content</a>
+<div class="progress" aria-hidden="true"><span data-progress></span></div>
+
+<!-- ============ Header ============ -->
+<header class="hdr" data-header>
+  <div class="hdr__in">
+    <a href="#top" class="hdr__logo" aria-label="Razeen — home"><img src="assets/img/brand/razeen-logo.png" alt="Razeen" width="140" height="43"></a>
+    <nav aria-label="Primary" class="hidden lg:block">
+      <ul class="nav" data-underline>
+        <li class="nav__bar" aria-hidden="true"></li>
+        <li><a href="#about" data-nav class="nav__a">About</a></li>
+        <li><a href="#services" data-nav class="nav__a">Services</a></li>
+        <li><a href="#skills" data-nav class="nav__a">Skills</a></li>
+        <li><a href="#experience" data-nav class="nav__a">Experience</a></li>
+        <li><a href="#projects" data-nav class="nav__a">Work</a></li>
+        <li><a href="#contact" data-nav class="nav__a">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="flex items-center gap-2">
+      <a href="assets/resume/Resume-Ahamed-Razeen.pdf" download class="btn btn--glass hidden md:inline-flex" aria-label="Download résumé (PDF)"><i data-lucide="download" class="h-4 w-4"></i><span class="lg:hidden xl:inline">Résumé</span></a>
+      <a href="#contact" class="btn btn--primary hidden sm:inline-flex" data-magnetic><span>Let's talk</span><i data-lucide="arrow-up-right" class="h-4 w-4"></i></a>
+      <button type="button" class="menu-toggle lg:hidden" data-menu-toggle aria-expanded="false" aria-controls="drawer">
+        <span class="sr-only">Toggle navigation</span><i data-lucide="menu" class="h-5 w-5 menu-ico-open"></i><i data-lucide="x" class="h-5 w-5 menu-ico-close"></i>
+      </button>
+    </div>
+  </div>
+  <div id="drawer" class="drawer lg:hidden" data-menu>
+    <ul class="drawer__ul">
+      <li><a href="#about" class="drawer__a"><span><em>01</em>About</span><i data-lucide="arrow-up-right" class="h-4 w-4"></i></a></li>
+      <li><a href="#services" class="drawer__a"><span><em>02</em>Services</span><i data-lucide="arrow-up-right" class="h-4 w-4"></i></a></li>
+      <li><a href="#skills" class="drawer__a"><span><em>03</em>Skills</span><i data-lucide="arrow-up-right" class="h-4 w-4"></i></a></li>
+      <li><a href="#experience" class="drawer__a"><span><em>04</em>Experience</span><i data-lucide="arrow-up-right" class="h-4 w-4"></i></a></li>
+      <li><a href="#projects" class="drawer__a"><span><em>05</em>Work</span><i data-lucide="arrow-up-right" class="h-4 w-4"></i></a></li>
+      <li><a href="#process" class="drawer__a"><span><em>06</em>Process</span><i data-lucide="arrow-up-right" class="h-4 w-4"></i></a></li>
+      <li><a href="#contact" class="drawer__a"><span><em>07</em>Contact</span><i data-lucide="arrow-up-right" class="h-4 w-4"></i></a></li>
+      <li class="grid grid-cols-2 gap-2 pt-4"><a href="assets/resume/Resume-Ahamed-Razeen.pdf" download class="btn btn--glass justify-center"><i data-lucide="download" class="h-4 w-4"></i> Résumé</a><a href="#contact" class="btn btn--primary justify-center">Let's talk</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="main">
+<!-- ============ Hero ============ -->
+<section id="top" class="hero">
+  <div class="hero__bg" aria-hidden="true">
+    <span class="blob blob--1" data-speed="0.25"></span>
+    <span class="blob blob--2" data-speed="0.15"></span>
+    <span class="blob blob--3" data-speed="0.35"></span>
+    <span class="blob blob--4" data-speed="0.2"></span>
+    <span class="hero__grid"></span>
+  </div>
+
+  <div class="wrap hero__in">
+    <div class="hero__copy">
+      <p class="hello" data-hero>
+        <span class="hello__mark"><img src="assets/img/brand/razeen-mark.png" alt="" width="28" height="29"></span>
+        <span>Hi, I'm <strong>Ahamed Razeen</strong></span>
+      </p>
+      <h1 class="hero__h1" aria-label="Designing Digital Experiences. Building Powerful Interfaces.">
+        <span class="hero__line" aria-hidden="true"><span class="m"><span data-hero-word>Designing</span></span> <span class="m"><em data-hero-word>Digital</em></span> <span class="m"><em data-hero-word>Experiences<span class="pd">.</span></em></span></span>
+        <span class="hero__line" aria-hidden="true"><span class="m"><span data-hero-word>Building</span></span> <span class="m"><em data-hero-word>Powerful</em></span> <span class="m"><em data-hero-word>Interfaces<span class="pd">.</span></em></span></span>
+      </h1>
+      <p class="roles" data-hero>
+        <span class="roles__k">I work as</span>
+        <span class="roles__win" data-roles aria-hidden="true">
+          <span class="roles__item is-on">a Senior UI Developer</span>
+          <span class="roles__item">a UI/UX Designer</span>
+          <span class="roles__item">a Frontend Developer</span>
+          <span class="roles__item">a React Developer</span>
+          <span class="roles__item">a Web Designer</span>
+        </span>
+        <span class="sr-only">a Senior UI Developer, UI/UX Designer, Frontend Developer, React Developer and Web Designer</span>
+      </p>
+      <p class="hero__p" data-hero>I'm a Senior UI Developer and UI/UX Designer passionate about transforming complex ideas into beautiful, responsive, and user-friendly digital experiences.</p>
+      <div class="hero__ctas" data-hero>
+        <a href="#contact" class="btn btn--primary btn--lg" data-magnetic><span>Let's Work Together</span><i data-lucide="arrow-up-right" class="h-4 w-4"></i></a>
+        <a href="assets/resume/Resume-Ahamed-Razeen.pdf" download class="btn btn--glass btn--lg" data-magnetic><i data-lucide="download" class="h-4 w-4"></i><span>Download Résumé</span></a>
+      </div>
+      <div class="hero__meta" data-hero>
+        <ul class="socials" aria-label="Social links">
+          <li><a href="https://www.linkedin.com/in/ahamed-razeen-00747114a/" target="_blank" rel="noopener" class="soc" aria-label="LinkedIn"><i data-lucide="brand-linkedin" class="h-[18px] w-[18px]"></i></a></li>
+          <li><a href="#github-url-needed" class="soc" aria-label="GitHub" data-social-todo="github"><i data-lucide="brand-github" class="h-[18px] w-[18px]"></i></a></li>
+          <li><a href="#instagram-url-needed" class="soc" aria-label="Instagram" data-social-todo="instagram"><i data-lucide="brand-instagram" class="h-[18px] w-[18px]"></i></a></li>
+          <li><a href="https://www.facebook.com/ahamed.razeen.56/" target="_blank" rel="noopener" class="soc" aria-label="Facebook"><i data-lucide="brand-facebook" class="h-[18px] w-[18px]"></i></a></li>
+          <li><a href="https://wa.me/918124140054" target="_blank" rel="noopener" class="soc" aria-label="WhatsApp"><i data-lucide="brand-whatsapp" class="h-[18px] w-[18px]"></i></a></li>
+          <li><a href="mailto:yem.yem.razeen@gmail.com" class="soc" aria-label="Email"><i data-lucide="mail" class="h-[18px] w-[18px]"></i></a></li>
+        </ul>
+        <span class="hero__loc"><i data-lucide="map-pin" class="h-4 w-4"></i> Chennai, India</span>
+      </div>
+    </div>
+
+    <div class="hero__visual" data-hero-visual>
+      <div class="pcard-hero" data-tilt>
+        <div class="pcard-hero__glow" aria-hidden="true"></div>
+        <div class="pcard-hero__top">
+          <span class="pcard-hero__dots" aria-hidden="true"><i></i><i></i><i></i></span>
+          <span class="pcard-hero__clock"><i data-lucide="clock" class="h-3.5 w-3.5"></i> <span data-clock>—</span> IST</span>
+        </div>
+        <div class="avatar">
+          <span class="avatar__ring" aria-hidden="true"></span>
+          <!-- Profile image: replace the mark below with your photo, e.g. <img src="assets/img/brand/ahamed-razeen.jpg" alt="Ahamed Razeen" class="avatar__photo"> -->
+          <span class="avatar__img"><img src="assets/img/brand/razeen-mark.png" alt="Razeen brand mark" width="198" height="204"></span>
+        </div>
+        <h2 class="pcard-hero__name">Ahamed Razeen</h2>
+        <p class="pcard-hero__role">Senior UI Developer · UI/UX Designer</p>
+        <div class="pcard-hero__flow" aria-label="Workflow: Figma to production code">
+          <span class="flow-chip"><i data-lucide="brand-figma" class="h-3.5 w-3.5"></i> Figma</span>
+          <span class="flow-arrow" aria-hidden="true"><i></i></span>
+          <span class="flow-chip"><i data-lucide="code-xml" class="h-3.5 w-3.5"></i> Code</span>
+          <span class="flow-arrow" aria-hidden="true"><i></i></span>
+          <span class="flow-chip"><i data-lucide="rocket" class="h-3.5 w-3.5"></i> Ship</span>
+        </div>
+        <dl class="pcard-hero__facts">
+          <div><dt>Focus</dt><dd>UI/UX + Frontend</dd></div>
+          <div><dt>Based in</dt><dd>Chennai, IN</dd></div>
+        </dl>
+      </div>
+
+      <div class="tech" aria-hidden="true">
+        <span class="tech__i tech__i--figma" data-depth="1.4"><i data-lucide="brand-figma" class="h-6 w-6"></i></span>
+        <span class="tech__i tech__i--react" data-depth="0.8"><i data-lucide="brand-react" class="h-6 w-6"></i></span>
+        <span class="tech__i tech__i--tailwind" data-depth="1.1"><i data-lucide="brand-tailwind" class="h-6 w-6"></i></span>
+        <span class="tech__i tech__i--html" data-depth="0.6"><i data-lucide="brand-html5" class="h-5 w-5"></i></span>
+        <span class="tech__i tech__i--js" data-depth="1.2"><i data-lucide="brand-javascript" class="h-5 w-5"></i></span>
+        <span class="tech__i tech__i--css" data-depth="0.9"><i data-lucide="brand-css3" class="h-5 w-5"></i></span>
+      </div>
+      <div class="shapes" aria-hidden="true">
+        <span class="shape shape--ring"></span>
+        <span class="shape shape--star"><svg viewBox="0 0 24 24"><path d="M12 0c.6 6.4 5.6 11.4 12 12-6.4.6-11.4 5.6-12 12-.6-6.4-5.6-11.4-12-12C6.4 11.4 11.4 6.4 12 0Z"/></svg></span>
+        <span class="shape shape--pill"></span>
+        <span class="shape shape--dots"></span>
+      </div>
+    </div>
+  </div>
+
+  <div class="marquee" aria-label="Products featured in my work">
+    <div class="marquee__track" aria-hidden="true">
+      <span>123PayStubs</span><i></i><span>Form 941 Generator</span><i></i><span>PayWow</span><i></i><span>Express PayStub</span><i></i><span>VR Designs</span><i></i><span>Tiffin Ready</span><i></i>
+      <span>123PayStubs</span><i></i><span>Form 941 Generator</span><i></i><span>PayWow</span><i></i><span>Express PayStub</span><i></i><span>VR Designs</span><i></i><span>Tiffin Ready</span><i></i>
+    </div>
+    <p class="sr-only">Products featured in my work: 123PayStubs, Form 941 Generator, PayWow, Express PayStub, VR Designs, and Tiffin Ready.</p>
+  </div>
+</section>
+
+<!-- ============ Stats ============ -->
+<section class="stats" aria-label="At a glance">
+  <div class="wrap">
+    <dl class="stats__grid">
+      <div class="stat" data-reveal><dt>Years in UI design &amp; development</dt><dd><span data-count="7">7</span><span class="stat__suf">+</span></dd></div>
+      <div class="stat" data-reveal data-delay="80"><dt>Companies, from agency to enterprise</dt><dd><span data-count="3">3</span></dd></div>
+      <div class="stat" data-reveal data-delay="160"><dt>Projects in this portfolio</dt><dd><span data-count="9">9</span></dd></div>
+      <div class="stat" data-reveal data-delay="240"><dt>Tools &amp; core skills</dt><dd><span data-count="20">20</span></dd></div>
+    </dl>
+  </div>
+</section>
+
+<!-- ============ About ============ -->
+<section id="about" class="sec sec--about">
+  <div class="wrap about">
+    <div class="about__intro">
+      <div class="about__sticky">
+        <p class="eyebrow" data-reveal><span>01</span> About me</p>
+        <h2 class="h2" data-split>A designer who <em>writes production code<span class="pd">.</span></em></h2>
+        <p class="lede" data-reveal>I work where design meets engineering. With a Master of Computer Applications and 7+ years across web design and UI development, I've grown from site layouts and graphics to complete product interfaces: marketing sites, data-heavy web applications and mobile app screens.</p>
+        <div class="about__meta" data-reveal>
+          <p class="edu"><i data-lucide="graduation-cap" class="h-5 w-5"></i><span><strong>MCA</strong> · Anna University, 2018</span></p>
+          <p class="edu"><i data-lucide="briefcase" class="h-5 w-5"></i><span><strong>UI Developer</strong> · Anoud Technologies</span></p>
+        </div>
+      </div>
+    </div>
+
+    <ul class="bento bento--about">
+      <li class="fcard fcard--wide fcard--lavender spot" data-reveal>
+        <span class="gico gico--violet"><i data-lucide="pen-tool" class="h-5 w-5"></i></span>
+        <h3>UI/UX Design</h3>
+        <p>User flows, wireframes and polished screens in Figma, designed around the real task and real content, not lorem ipsum.</p>
+        <div class="fcard__art fcard__art--wire" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+      </li>
+      <li class="fcard fcard--sky spot" data-reveal data-delay="60">
+        <span class="gico gico--sky"><i data-lucide="code-xml" class="h-5 w-5"></i></span>
+        <h3>Frontend Development</h3>
+        <p>Semantic HTML, modern CSS and JavaScript that teams can read and extend.</p>
+      </li>
+      <li class="fcard fcard--pink spot" data-reveal data-delay="120">
+        <span class="gico gico--rose"><i data-lucide="brand-react" class="h-5 w-5"></i></span>
+        <h3>React Development</h3>
+        <p>Reusable, component-based React interfaces with predictable behaviour.</p>
+      </li>
+      <li class="fcard fcard--wide fcard--peach spot" data-reveal data-delay="60">
+        <span class="gico gico--peach"><i data-lucide="brand-figma" class="h-5 w-5"></i></span>
+        <h3>Figma to pixel-perfect implementation</h3>
+        <p>Spacing, type scale and states carried faithfully from the design file into production code, at every breakpoint.</p>
+        <div class="fcard__art fcard__art--f2c" aria-hidden="true"><span>Figma</span><b></b><span>&lt;/&gt;</span></div>
+      </li>
+      <li class="fcard fcard--mint spot" data-reveal>
+        <span class="gico gico--green"><i data-lucide="monitor-smartphone" class="h-5 w-5"></i></span>
+        <h3>Responsive Web Design</h3>
+        <p>Layouts planned from 320px phones up to wide desktops.</p>
+      </li>
+      <li class="fcard fcard--cream spot" data-reveal>
+        <span class="gico gico--violet"><i data-lucide="building-2" class="h-5 w-5"></i></span>
+        <h3>Enterprise Application UI</h3>
+        <p>Data-heavy forms, dashboards and workflows made calm and usable.</p>
+      </li>
+      <li class="fcard fcard--sky spot" data-reveal data-delay="60">
+        <span class="gico gico--sky"><i data-lucide="lightbulb" class="h-5 w-5"></i></span>
+        <h3>Problem Solving</h3>
+        <p>Reproduce, isolate, test and fix the cause, not the symptom.</p>
+      </li>
+      <li class="fcard fcard--mint spot" data-reveal data-delay="120">
+        <span class="gico gico--green"><i data-lucide="globe" class="h-5 w-5"></i></span>
+        <h3>Cross-browser Compatibility</h3>
+        <p>Consistent rendering and behaviour across browsers and devices.</p>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ Services ============ -->
+<section id="services" class="sec sec--services">
+  <div class="wrap">
+    <div class="shead">
+      <p class="eyebrow" data-reveal><span>02</span> Services</p>
+      <h2 class="h2" data-split>Everything between <em>the idea and the interface<span class="pd">.</span></em></h2>
+      <p class="shead__sub" data-reveal>End-to-end interface work, from the first wireframe to responsive, production-ready code.</p>
+    </div>
+    <div class="svc-grid">
+      <article class="svc spot" data-reveal>
+        <span class="svc__n">01</span>
+        <span class="gico gico--lg gico--green"><i data-lucide="code-xml" class="h-6 w-6"></i></span>
+        <h3>Frontend Development</h3>
+        <p>Semantic, maintainable HTML, CSS and JavaScript that is accessible and easy for teams to extend.</p>
+        <ul class="svc__tags"><li>HTML5 &amp; CSS3</li><li>JavaScript</li><li>Tailwind CSS</li></ul>
+      </article>
+      <article class="svc spot" data-reveal data-delay="70">
+        <span class="svc__n">02</span>
+        <span class="gico gico--lg gico--rose"><i data-lucide="brand-react" class="h-6 w-6"></i></span>
+        <h3>React Development</h3>
+        <p>Reusable, component-based React interfaces with consistent styling and predictable behaviour.</p>
+        <ul class="svc__tags"><li>Components</li><li>JSX</li><li>UI states</li></ul>
+      </article>
+      <article class="svc spot" data-reveal data-delay="140">
+        <span class="svc__n">03</span>
+        <span class="gico gico--lg gico--peach"><i data-lucide="monitor-smartphone" class="h-6 w-6"></i></span>
+        <h3>Responsive Web Design</h3>
+        <p>Layouts that adapt gracefully from large desktops to 320px phones, tested on real breakpoints.</p>
+        <ul class="svc__tags"><li>Mobile-first</li><li>Fluid type</li><li>Touch-friendly</li></ul>
+      </article>
+      <article class="svc spot" data-reveal>
+        <span class="svc__n">04</span>
+        <span class="gico gico--lg gico--violet"><i data-lucide="pen-tool" class="h-6 w-6"></i></span>
+        <h3>UI/UX Design</h3>
+        <p>User flows, wireframes and high-fidelity interfaces in Figma, built around real tasks and real content.</p>
+        <ul class="svc__tags"><li>User flows</li><li>Wireframes</li><li>Prototypes</li></ul>
+      </article>
+      <article class="svc spot" data-reveal data-delay="70">
+        <span class="svc__n">05</span>
+        <span class="gico gico--lg gico--sky"><i data-lucide="layout-template" class="h-6 w-6"></i></span>
+        <h3>Website Design</h3>
+        <p>Marketing sites and landing pages with clear hierarchy, strong calls to action and a consistent visual language.</p>
+        <ul class="svc__tags"><li>Landing pages</li><li>Marketing sites</li><li>Visual design</li></ul>
+      </article>
+      <article class="svc spot" data-reveal data-delay="140">
+        <span class="svc__n">06</span>
+        <span class="gico gico--lg gico--aqua"><i data-lucide="layout-dashboard" class="h-6 w-6"></i></span>
+        <h3>Enterprise Application UI</h3>
+        <p>Dashboards, multi-step forms and data-heavy screens that stay clear and consistent as products grow.</p>
+        <ul class="svc__tags"><li>Dashboards</li><li>Complex forms</li><li>Design consistency</li></ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ Skills (Bento) ============ -->
+<section id="skills" class="sec sec--skills">
+  <div class="wrap">
+    <div class="shead">
+      <p class="eyebrow" data-reveal><span>03</span> Skills &amp; tools</p>
+      <h2 class="h2" data-split>The toolkit behind <em>every pixel<span class="pd">.</span></em></h2>
+    </div>
+    <div class="bento bento--skills">
+      <article class="scard scard--front spot" data-reveal>
+        <header class="scard__head">
+          <span class="gico gico--sky"><i data-lucide="code-xml" class="h-5 w-5"></i></span>
+          <div><p class="scard__k">Category</p><h3>Frontend</h3></div>
+        </header>
+        <ul class="chips chips--lg">
+          <li class="chip"><span class="chip__i" style="--c:#E34F26"><i data-lucide="brand-html5" class="h-5 w-5"></i></span>HTML5</li>
+          <li class="chip"><span class="chip__i" style="--c:#663399"><i data-lucide="brand-css3" class="h-5 w-5"></i></span>CSS3</li>
+          <li class="chip"><span class="chip__i" style="--c:#C6538C"><i data-lucide="brand-sass" class="h-5 w-5"></i></span>SASS</li>
+          <li class="chip"><span class="chip__i" style="--c:#B8860B"><i data-lucide="brand-javascript" class="h-5 w-5"></i></span>JavaScript</li>
+          <li class="chip"><span class="chip__i" style="--c:#0E8AB0"><i data-lucide="brand-react" class="h-5 w-5"></i></span>React</li>
+          <li class="chip"><span class="chip__i" style="--c:#0891B2"><i data-lucide="brand-tailwind" class="h-5 w-5"></i></span>Tailwind CSS</li>
+          <li class="chip"><span class="chip__i" style="--c:#7952B3"><i data-lucide="brand-bootstrap" class="h-5 w-5"></i></span>Bootstrap</li>
+          <li class="chip"><span class="chip__i" style="--c:#0769AD"><i data-lucide="brand-jquery" class="h-5 w-5"></i></span>jQuery</li>
+        </ul>
+        <div class="devices" aria-hidden="true">
+          <span class="dev dev--d"><span class="dev__s"></span>1440</span>
+          <span class="dev dev--t"><span class="dev__s"></span>768</span>
+          <span class="dev dev--m"><span class="dev__s"></span>375</span>
+        </div>
+        <div class="scard__code" aria-hidden="true">
+          <span><b>&lt;ProjectCard</b> <i>data</i>=<u>{project}</u><b>&gt;</b></span>
+          <span class="pl-4"><b>&lt;h3</b> <i>className</i>=<u>"font-display"</u><b>&gt;</b>{title}<b>&lt;/h3&gt;</b></span>
+          <span><b>&lt;/ProjectCard&gt;</b></span>
+        </div>
+      </article>
+
+      <article class="scard scard--design spot" data-reveal data-delay="80">
+        <header class="scard__head">
+          <span class="gico gico--violet"><i data-lucide="palette" class="h-5 w-5"></i></span>
+          <div><p class="scard__k">Category</p><h3>Design</h3></div>
+        </header>
+        <ul class="chips">
+          <li class="chip"><span class="chip__i" style="--c:#F24E1E"><i data-lucide="brand-figma" class="h-5 w-5"></i></span>Figma</li>
+          <li class="chip"><span class="chip__i chip__i--txt" style="--c:#C1188B">Xd</span>Adobe XD</li>
+          <li class="chip"><span class="chip__i chip__i--txt" style="--c:#1473E6">Ps</span>Adobe Photoshop</li>
+          <li class="chip"><span class="chip__i chip__i--txt" style="--c:#E07A00">Ai</span>Adobe Illustrator</li>
+        </ul>
+      </article>
+
+      <article class="scard scard--core spot" data-reveal data-delay="160">
+        <header class="scard__head">
+          <span class="gico gico--green"><i data-lucide="sparkles" class="h-5 w-5"></i></span>
+          <div><p class="scard__k">Category</p><h3>Core Expertise</h3></div>
+        </header>
+        <ul class="core">
+          <li><i data-lucide="circle-check" class="h-[18px] w-[18px]"></i>UI/UX Design</li>
+          <li><i data-lucide="circle-check" class="h-[18px] w-[18px]"></i>Responsive Design</li>
+          <li><i data-lucide="circle-check" class="h-[18px] w-[18px]"></i>Component-based Development</li>
+          <li><i data-lucide="circle-check" class="h-[18px] w-[18px]"></i>Cross-browser Compatibility</li>
+          <li><i data-lucide="circle-check" class="h-[18px] w-[18px]"></i>Enterprise UI Development</li>
+        </ul>
+      </article>
+
+      <article class="scard scard--ai spot" data-reveal>
+        <header class="scard__head">
+          <span class="gico gico--peach"><i data-lucide="bot" class="h-5 w-5"></i></span>
+          <div><p class="scard__k">Category</p><h3>AI Tools</h3></div>
+        </header>
+        <ul class="chips">
+          <li class="chip"><span class="chip__i" style="--c:#C15F3C"><i data-lucide="brand-claude" class="h-5 w-5"></i></span>Claude AI</li>
+          <li class="chip"><span class="chip__i" style="--c:#272340"><i data-lucide="brand-cursor" class="h-5 w-5"></i></span>Cursor AI</li>
+          <li class="chip"><span class="chip__i" style="--c:#10A37F"><i data-lucide="brand-openai" class="h-5 w-5"></i></span>ChatGPT</li>
+        </ul>
+        <p class="scard__note">Part of my AI-assisted development workflow.</p>
+      </article>
+
+      <article class="scard scard--flow" data-reveal data-delay="80">
+        <h3 class="scard__flowh">How the tools fit together</h3>
+        <ol class="wf">
+          <li><span class="wf__n">1</span><div><p class="wf__t">Design</p><p class="wf__d">Figma, Adobe XD, Photoshop, Illustrator</p></div></li>
+          <li><span class="wf__n">2</span><div><p class="wf__t">Build</p><p class="wf__d">HTML5, SASS, Tailwind CSS, JavaScript, React</p></div></li>
+          <li><span class="wf__n">3</span><div><p class="wf__t">Verify</p><p class="wf__d">Cross-browser and responsive testing, with AI-assisted review</p></div></li>
+        </ol>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ Experience & Education ============ -->
+<section id="experience" class="sec sec--exp">
+  <div class="wrap exp">
+    <div class="exp__head">
+      <div class="about__sticky">
+        <p class="eyebrow" data-reveal><span>04</span> Experience</p>
+        <h2 class="h2" data-split>7+ years of <em>shipping interfaces<span class="pd">.</span></em></h2>
+        <p class="shead__sub" data-reveal>From web design and graphics to product UI for enterprise teams, always working across both design and code.</p>
+        <ul class="exp__facts" data-reveal>
+          <li><strong>4</strong><span>Roles</span></li>
+          <li><strong>3</strong><span>Companies</span></li>
+          <li><strong>2018</strong><span>Started</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="exp__body">
+      <h3 class="sub-h" data-reveal><i data-lucide="briefcase" class="h-5 w-5"></i>Work experience</h3>
+      <ol class="tl" data-timeline>
+      <li class="tl__line" aria-hidden="true"><span class="tl__fill" data-timeline-fill></span></li>
+      <li class="tl__item" data-reveal>
+        <span class="tl__node is-current" aria-hidden="true"><i data-lucide="briefcase" class="h-4 w-4"></i></span>
+        <article class="tl__card">
+          <div class="tl__meta"><span class="tl__when"><i data-lucide="calendar" class="h-4 w-4"></i>Jul 2023 – Present<span class="tl__dur"></span></span><span class="tag tag--mint"><span class="live-dot"></span>Current</span></div>
+          <h4 class="tl__title">UI Developer</h4>
+          <p class="tl__org">Anoud Technologies <span class="tl__sub">(part of the QIC family)</span> <span class="tl__place"><i data-lucide="map-pin" class="h-3.5 w-3.5"></i>Chennai</span></p>
+          <ul class="tl__pts">
+            <li>Develop responsive, mobile-adaptive web application interfaces with HTML5, CSS3, Bootstrap and JavaScript.</li>
+            <li>Designed and developed the company home site and product landing pages.</li>
+            <li>Work in agile teams following Test-Driven Development (TDD) practices.</li>
+            <li>Create visual assets for the web, including banners and icon design.</li>
+            <li>Use AI-assisted development workflows with Claude AI, Cursor AI and ChatGPT.</li>
+          </ul>
+          <ul class="ptags tl__tags" aria-label="Technologies"><li>HTML5</li><li>CSS3</li><li>Bootstrap</li><li>JavaScript</li><li>Agile / TDD</li><li>AI tools</li></ul>
+        </article>
+      </li>
+      <li class="tl__item" data-reveal>
+        <span class="tl__node" aria-hidden="true"><i data-lucide="briefcase" class="h-4 w-4"></i></span>
+        <article class="tl__card">
+          <div class="tl__meta"><span class="tl__when"><i data-lucide="calendar" class="h-4 w-4"></i>Jan 2023 – May 2023<span class="tl__dur"></span></span></div>
+          <h4 class="tl__title">Senior Software Engineer</h4>
+          <p class="tl__org">Prodapt Solutions <span class="tl__place"><i data-lucide="map-pin" class="h-3.5 w-3.5"></i>Chennai</span></p>
+          <ul class="tl__pts">
+            <li>Built web application features with React, JavaScript, HTML, CSS, Bootstrap and PrimeNG components, alongside Python.</li>
+            <li>Delivered responsive, mobile-adaptive application screens.</li>
+            <li>Followed agile methodology with Test-Driven Development (TDD).</li>
+          </ul>
+          <ul class="ptags tl__tags" aria-label="Technologies"><li>React</li><li>JavaScript</li><li>Bootstrap</li><li>PrimeNG</li><li>Python</li></ul>
+        </article>
+      </li>
+      <li class="tl__item" data-reveal>
+        <span class="tl__node" aria-hidden="true"><i data-lucide="briefcase" class="h-4 w-4"></i></span>
+        <article class="tl__card">
+          <div class="tl__meta"><span class="tl__when"><i data-lucide="calendar" class="h-4 w-4"></i>Jan 2019 – Dec 2022<span class="tl__dur"></span></span></div>
+          <h4 class="tl__title">Web Designer</h4>
+          <p class="tl__org">SPAN Technology Services <span class="tl__place"><i data-lucide="map-pin" class="h-3.5 w-3.5"></i>Chennai</span></p>
+          <ul class="tl__pts">
+            <li>Designed and built websites with HTML, CSS, Bootstrap, mobile AMP, Vuetify Material Design and JavaScript.</li>
+            <li>Created responsive, mobile-adaptive designs for payroll and tax-filing products including 123PayStubs, Form 941 Generator, PayWow and Express PayStub.</li>
+            <li>Designed Android app interfaces, including the 123PayStubs mobile app.</li>
+            <li>Designed all site layouts and graphics in Adobe Photoshop and Illustrator.</li>
+          </ul>
+          <ul class="ptags tl__tags" aria-label="Technologies"><li>HTML5</li><li>CSS3</li><li>Bootstrap</li><li>AMP</li><li>Vuetify</li><li>Photoshop</li><li>Illustrator</li></ul>
+        </article>
+      </li>
+      <li class="tl__item" data-reveal>
+        <span class="tl__node" aria-hidden="true"><i data-lucide="briefcase" class="h-4 w-4"></i></span>
+        <article class="tl__card">
+          <div class="tl__meta"><span class="tl__when"><i data-lucide="calendar" class="h-4 w-4"></i>Jun 2018 – Dec 2018<span class="tl__dur"></span></span></div>
+          <h4 class="tl__title">Web Designer Trainee</h4>
+          <p class="tl__org">Brassy Academy <span class="tl__place"><i data-lucide="map-pin" class="h-3.5 w-3.5"></i>Tirunelveli</span></p>
+          <ul class="tl__pts">
+            <li>Implemented web features and functionality with PHP, JavaScript, CSS and MySQL.</li>
+            <li>Built navigation menus with Bootstrap 4 and email functionality with PHP.</li>
+            <li>Maintained e-commerce websites.</li>
+          </ul>
+          <ul class="ptags tl__tags" aria-label="Technologies"><li>PHP</li><li>JavaScript</li><li>MySQL</li><li>Bootstrap 4</li></ul>
+        </article>
+      </li>
+      </ol>
+
+      <h3 class="sub-h sub-h--edu" id="education" data-reveal><i data-lucide="graduation-cap" class="h-5 w-5"></i>Education &amp; certifications</h3>
+      <div class="edu-grid">
+        <article class="ecard ecard--lavender" data-reveal>
+          <span class="ecard__year">2018</span>
+          <span class="gico gico--violet"><i data-lucide="graduation-cap" class="h-5 w-5"></i></span>
+          <h4>Master of Computer Applications (MCA)</h4>
+          <p class="ecard__org">St Joseph's College of Engineering</p>
+          <p class="ecard__meta">Anna University · Chennai</p>
+        </article>
+        <article class="ecard ecard--sky" data-reveal data-delay="80">
+          <span class="ecard__year">2015</span>
+          <span class="gico gico--sky"><i data-lucide="book-open" class="h-5 w-5"></i></span>
+          <h4>B.Sc. Computer Science</h4>
+          <p class="ecard__org">Aditanar College of Arts and Science</p>
+          <p class="ecard__meta">Manonmaniam Sundaranar University · Tirunelveli</p>
+        </article>
+        <article class="ecard ecard--cert" data-reveal data-delay="160">
+          <span class="gico gico--green"><i data-lucide="award" class="h-5 w-5"></i></span>
+          <h4>Certifications</h4>
+          <ul class="certs">
+            <li><strong>Full Stack Developer</strong><span>NxtWave · CCBP 4.0 Certification Programs</span></li>
+            <li><strong>Executive Software Development Program</strong><span>Brassy Academy, Tirunelveli</span></li>
+            <li><strong>PHP Certification</strong><span>Greens Technologies, Chennai</span></li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ Projects ============ -->
+<section id="projects" class="sec sec--work">
+  <div class="wrap">
+    <div class="shead shead--split">
+      <div>
+        <p class="eyebrow" data-reveal><span>05</span> Selected work</p>
+        <h2 class="h2" data-split>Projects, <em>crafted with care<span class="pd">.</span></em></h2>
+      </div>
+      <div class="seg" role="group" aria-label="Filter projects" data-reveal>
+        <span class="seg__pill" aria-hidden="true"></span>
+        <button type="button" class="seg__btn is-active" data-filter="all" aria-pressed="true">All work <sup>9</sup></button><button type="button" class="seg__btn" data-filter="web" aria-pressed="false">Websites <sup>5</sup></button><button type="button" class="seg__btn" data-filter="app" aria-pressed="false">Web apps <sup>2</sup></button><button type="button" class="seg__btn" data-filter="mobile" aria-pressed="false">Mobile <sup>2</sup></button>
+      </div>
+    </div>
+    <p class="sr-only" data-filter-status aria-live="polite"></p>
+    <div class="pgrid" data-pgrid>
+      <article class="pc pc--feature pc--browser pc--sky" data-cat="web" data-reveal data-delay="0">
+        <div class="pc__media">
+          <div class="pc__frame"><div class="pc__chrome" aria-hidden="true"><i></i><i></i><i></i><span>123paystubs.com</span></div><div class="pc__img"><img src="assets/img/projects/123paystubs-website.jpg" alt="123PayStubs — Marketing website" loading="lazy" class="is-tall"></div></div>
+          <span class="pc__view" aria-hidden="true"><i data-lucide="arrow-up-right" class="h-5 w-5"></i></span>
+        </div>
+        <div class="pc__body">
+          <p class="pc__meta"><span class="pc__cat">Website</span><span class="pc__kind">Marketing website</span></p>
+          <h3 class="pc__title"><button type="button" class="pc__btn" data-project="123paystubs-website" aria-label="123PayStubs — view case study">123PayStubs</button></h3>
+          <p class="pc__p">A conversion-focused website for an online paystub generator, built around one simple promise: create a paystub in three steps.</p>
+          <ul class="ptags"><li>Hero &amp; CTA</li><li>Audience sections</li><li>FAQ</li></ul>
+          <div class="pc__actions"><span class="pc__more" aria-hidden="true">View details <i data-lucide="arrow-right" class="h-4 w-4"></i></span><a href="https://www.123paystubs.com/" target="_blank" rel="noopener" class="pc__live">Visit live site <i data-lucide="arrow-up-right" class="h-3.5 w-3.5"></i></a></div>
+        </div>
+      </article>
+      <article class="pc pc--m5 pc--browser pc--lavender" data-cat="app" data-reveal data-delay="80">
+        <div class="pc__media">
+          <div class="pc__frame"><div class="pc__chrome" aria-hidden="true"><i></i><i></i><i></i><span>secure.123paystubs.com</span></div><div class="pc__img"><img src="assets/img/projects/123paystubs-paystub-generator.jpg" alt="Paystub Generator — Web application" loading="lazy"></div></div>
+          <span class="pc__view" aria-hidden="true"><i data-lucide="arrow-up-right" class="h-5 w-5"></i></span>
+        </div>
+        <div class="pc__body">
+          <p class="pc__meta"><span class="pc__cat">Web app</span><span class="pc__kind">Web application</span></p>
+          <h3 class="pc__title"><button type="button" class="pc__btn" data-project="123paystubs-generator" aria-label="Paystub Generator — view case study">Paystub Generator</button></h3>
+          <p class="pc__p">The 123PayStubs app form that turns company, employee and earnings details into a ready-to-download paystub.</p>
+          <ul class="ptags"><li>Multi-step form</li><li>Data entry</li><li>Live totals</li></ul>
+          <div class="pc__actions"><span class="pc__more" aria-hidden="true">View details <i data-lucide="arrow-right" class="h-4 w-4"></i></span><a href="https://secure.123paystubs.com/create-paystub" target="_blank" rel="noopener" class="pc__live">Open application <i data-lucide="arrow-up-right" class="h-3.5 w-3.5"></i></a></div>
+        </div>
+      </article>
+      <article class="pc pc--m5 pc--device pc--mint" data-cat="mobile" data-reveal data-delay="160">
+        <div class="pc__media">
+          <div class="pc__frame"><div class="pc__img"><img src="assets/img/projects/123paystubs-mobile-app.jpg" alt="123PayStubs for Android — Mobile app UI" loading="lazy"></div></div>
+          <span class="pc__view" aria-hidden="true"><i data-lucide="arrow-up-right" class="h-5 w-5"></i></span>
+        </div>
+        <div class="pc__body">
+          <p class="pc__meta"><span class="pc__cat">Mobile</span><span class="pc__kind">Mobile app UI</span></p>
+          <h3 class="pc__title"><button type="button" class="pc__btn" data-project="123paystubs-mobile" aria-label="123PayStubs for Android — view case study">123PayStubs for Android</button></h3>
+          <p class="pc__p">Android screens that bring the paystub workflow to mobile, from sign-in to withholding details.</p>
+          <ul class="ptags"><li>Android</li><li>Multi-step flow</li><li>Sign-in</li></ul>
+          <div class="pc__actions"><span class="pc__more" aria-hidden="true">View details <i data-lucide="arrow-right" class="h-4 w-4"></i></span><a href="https://play.google.com/store/apps/details?id=com.span.se123paystubs&amp;hl=en" target="_blank" rel="noopener" class="pc__live">View on Google Play <i data-lucide="arrow-up-right" class="h-3.5 w-3.5"></i></a></div>
+        </div>
+      </article>
+      <article class="pc pc--s4 pc--browser pc--peach" data-cat="web" data-reveal data-delay="0">
+        <div class="pc__media">
+          <div class="pc__frame"><div class="pc__chrome" aria-hidden="true"><i></i><i></i><i></i><span>form941generator.com</span></div><div class="pc__img"><img src="assets/img/projects/form941-generator-website.jpg" alt="Form 941 Generator — Marketing website" loading="lazy" class="is-tall"></div></div>
+          <span class="pc__view" aria-hidden="true"><i data-lucide="arrow-up-right" class="h-5 w-5"></i></span>
+        </div>
+        <div class="pc__body">
+          <p class="pc__meta"><span class="pc__cat">Website</span><span class="pc__kind">Marketing website</span></p>
+          <h3 class="pc__title"><button type="button" class="pc__btn" data-project="form941" aria-label="Form 941 Generator — view case study">Form 941 Generator</button></h3>
+          <p class="pc__p">A landing site for e-filing IRS Form 941, organised around deadlines and quick action.</p>
+          <ul class="ptags"><li>Landing page</li><li>Deadline UI</li><li>E-file CTA</li></ul>
+          <div class="pc__actions"><span class="pc__more" aria-hidden="true">View details <i data-lucide="arrow-right" class="h-4 w-4"></i></span><a href="https://www.form941generator.com/" target="_blank" rel="noopener" class="pc__live">Visit live site <i data-lucide="arrow-up-right" class="h-3.5 w-3.5"></i></a></div>
+        </div>
+      </article>
+      <article class="pc pc--s4 pc--browser pc--aqua" data-cat="web" data-reveal data-delay="80">
+        <div class="pc__media">
+          <div class="pc__frame"><div class="pc__chrome" aria-hidden="true"><i></i><i></i><i></i><span class="pc__bar"></span></div><div class="pc__img"><img src="assets/img/projects/paywow-payroll-website.jpg" alt="PayWow — Payroll website" loading="lazy" class="is-tall"></div></div>
+          <span class="pc__view" aria-hidden="true"><i data-lucide="arrow-up-right" class="h-5 w-5"></i></span>
+        </div>
+        <div class="pc__body">
+          <p class="pc__meta"><span class="pc__cat">Website</span><span class="pc__kind">Payroll website</span></p>
+          <h3 class="pc__title"><button type="button" class="pc__btn" data-project="paywow-website" aria-label="PayWow — view case study">PayWow</button></h3>
+          <p class="pc__p">A friendly, illustration-led website for a one-stop payroll solution for employers.</p>
+          <ul class="ptags"><li>Illustration-led</li><li>Pricing</li><li>Sign-up</li></ul>
+          <div class="pc__actions"><span class="pc__more" aria-hidden="true">View details <i data-lucide="arrow-right" class="h-4 w-4"></i></span></div>
+        </div>
+      </article>
+      <article class="pc pc--s4 pc--browser pc--pink" data-cat="app" data-reveal data-delay="160">
+        <div class="pc__media">
+          <div class="pc__frame"><div class="pc__chrome" aria-hidden="true"><i></i><i></i><i></i><span class="pc__bar"></span></div><div class="pc__img"><img src="assets/img/projects/paywow-crm-dashboard.jpg" alt="PayWow Client Workspace — Web application" loading="lazy"></div></div>
+          <span class="pc__view" aria-hidden="true"><i data-lucide="arrow-up-right" class="h-5 w-5"></i></span>
+        </div>
+        <div class="pc__body">
+          <p class="pc__meta"><span class="pc__cat">Web app</span><span class="pc__kind">Web application</span></p>
+          <h3 class="pc__title"><button type="button" class="pc__btn" data-project="paywow-crm" aria-label="PayWow Client Workspace — view case study">PayWow Client Workspace</button></h3>
+          <p class="pc__p">A client-management screen for payroll teams: client details, collaborators, call notes and follow-ups in one view.</p>
+          <ul class="ptags"><li>Dashboard</li><li>Tabs</li><li>Forms</li></ul>
+          <div class="pc__actions"><span class="pc__more" aria-hidden="true">View details <i data-lucide="arrow-right" class="h-4 w-4"></i></span></div>
+        </div>
+      </article>
+      <article class="pc pc--s4 pc--browser pc--sky" data-cat="web" data-reveal data-delay="0">
+        <div class="pc__media">
+          <div class="pc__frame"><div class="pc__chrome" aria-hidden="true"><i></i><i></i><i></i><span class="pc__bar"></span></div><div class="pc__img"><img src="assets/img/projects/express-paystub-website.jpg" alt="Express PayStub — Landing page" loading="lazy" class="is-tall"></div></div>
+          <span class="pc__view" aria-hidden="true"><i data-lucide="arrow-up-right" class="h-5 w-5"></i></span>
+        </div>
+        <div class="pc__body">
+          <p class="pc__meta"><span class="pc__cat">Website</span><span class="pc__kind">Landing page</span></p>
+          <h3 class="pc__title"><button type="button" class="pc__btn" data-project="express-paystub" aria-label="Express PayStub — view case study">Express PayStub</button></h3>
+          <p class="pc__p">A clean landing page for an online paystub generator, with a step guide, features, FAQs and pricing.</p>
+          <ul class="ptags"><li>Landing page</li><li>Step guide</li><li>FAQ</li></ul>
+          <div class="pc__actions"><span class="pc__more" aria-hidden="true">View details <i data-lucide="arrow-right" class="h-4 w-4"></i></span></div>
+        </div>
+      </article>
+      <article class="pc pc--s4 pc--browser pc--mint" data-cat="web" data-reveal data-delay="80">
+        <div class="pc__media">
+          <div class="pc__frame"><div class="pc__chrome" aria-hidden="true"><i></i><i></i><i></i><span class="pc__bar"></span></div><div class="pc__img"><img src="assets/img/projects/vr-designs-signup.jpg" alt="VR Designs — Sign-up experience" loading="lazy"></div></div>
+          <span class="pc__view" aria-hidden="true"><i data-lucide="arrow-up-right" class="h-5 w-5"></i></span>
+        </div>
+        <div class="pc__body">
+          <p class="pc__meta"><span class="pc__cat">Website</span><span class="pc__kind">Sign-up experience</span></p>
+          <h3 class="pc__title"><button type="button" class="pc__btn" data-project="vr-designs" aria-label="VR Designs — view case study">VR Designs</button></h3>
+          <p class="pc__p">A split-screen sign-up page that pairs a welcoming illustration with a short, focused form.</p>
+          <ul class="ptags"><li>Sign-up form</li><li>Split screen</li><li>Illustration</li></ul>
+          <div class="pc__actions"><span class="pc__more" aria-hidden="true">View details <i data-lucide="arrow-right" class="h-4 w-4"></i></span></div>
+        </div>
+      </article>
+      <article class="pc pc--s4 pc--device pc--peach" data-cat="mobile" data-reveal data-delay="160">
+        <div class="pc__media">
+          <div class="pc__frame"><div class="pc__img"><img src="assets/img/projects/tiffin-ready-app.jpg" alt="Tiffin Ready — Mobile app UI" loading="lazy"></div></div>
+          <span class="pc__view" aria-hidden="true"><i data-lucide="arrow-up-right" class="h-5 w-5"></i></span>
+        </div>
+        <div class="pc__body">
+          <p class="pc__meta"><span class="pc__cat">Mobile</span><span class="pc__kind">Mobile app UI</span></p>
+          <h3 class="pc__title"><button type="button" class="pc__btn" data-project="tiffin-ready" aria-label="Tiffin Ready — view case study">Tiffin Ready</button></h3>
+          <p class="pc__p">A meal-booking app with a booking-deadline countdown, a confirmation state and booking history.</p>
+          <ul class="ptags"><li>Android</li><li>Booking flow</li><li>Status states</li></ul>
+          <div class="pc__actions"><span class="pc__more" aria-hidden="true">View details <i data-lucide="arrow-right" class="h-4 w-4"></i></span><a href="https://play.google.com/store/apps/details?id=com.spanenterprises.spanact&amp;hl=en" target="_blank" rel="noopener" class="pc__live">View on Google Play <i data-lucide="arrow-up-right" class="h-3.5 w-3.5"></i></a></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ Process ============ -->
+<section id="process" class="sec sec--process">
+  <div class="wrap">
+    <div class="shead">
+      <p class="eyebrow" data-reveal><span>06</span> Process</p>
+      <h2 class="h2" data-split>A clear process, <em>from discovery to delivery<span class="pd">.</span></em></h2>
+    </div>
+    <ol class="steps" data-steps>
+      <li class="steps__line" aria-hidden="true"><span data-steps-fill></span></li>
+      <li class="step" data-reveal>
+        <span class="step__dot"><i data-lucide="message-square-text" class="h-5 w-5"></i></span>
+        <p class="step__n">01</p>
+        <h3>Discover</h3>
+        <p>Clarify goals, users, content and constraints before a single pixel is placed.</p>
+      </li>
+      <li class="step" data-reveal data-delay="70">
+        <span class="step__dot"><i data-lucide="search" class="h-5 w-5"></i></span>
+        <p class="step__n">02</p>
+        <h3>Research</h3>
+        <p>Review references and existing products, map user flows and plan the structure.</p>
+      </li>
+      <li class="step" data-reveal data-delay="140">
+        <span class="step__dot"><i data-lucide="pen-tool" class="h-5 w-5"></i></span>
+        <p class="step__n">03</p>
+        <h3>Design</h3>
+        <p>Wireframes and high-fidelity screens in Figma, refined through feedback.</p>
+      </li>
+      <li class="step" data-reveal data-delay="210">
+        <span class="step__dot"><i data-lucide="code-xml" class="h-5 w-5"></i></span>
+        <p class="step__n">04</p>
+        <h3>Develop</h3>
+        <p>Build reusable components with HTML, Tailwind CSS, JavaScript or React.</p>
+      </li>
+      <li class="step" data-reveal data-delay="280">
+        <span class="step__dot"><i data-lucide="flask-conical" class="h-5 w-5"></i></span>
+        <p class="step__n">05</p>
+        <h3>Test</h3>
+        <p>Check every breakpoint and browser, from wide desktops to small phones.</p>
+      </li>
+      <li class="step" data-reveal data-delay="350">
+        <span class="step__dot"><i data-lucide="rocket" class="h-5 w-5"></i></span>
+        <p class="step__n">06</p>
+        <h3>Deliver</h3>
+        <p>Tune performance and accessibility, then hand over clean, documented code.</p>
+      </li>
+    </ol>
+
+    <ul class="principles">
+      <li data-reveal><span class="gico gico--green"><i data-lucide="blend" class="h-5 w-5"></i></span><div><h3>Designer and developer</h3><p>I speak both languages, so less is lost between mockup and production.</p></div></li>
+      <li data-reveal data-delay="70"><span class="gico gico--sky"><i data-lucide="scan-eye" class="h-5 w-5"></i></span><div><h3>Detail-oriented</h3><p>Spacing, alignment and states get the same care as the headline.</p></div></li>
+      <li data-reveal data-delay="140"><span class="gico gico--peach"><i data-lucide="smartphone" class="h-5 w-5"></i></span><div><h3>Responsive by default</h3><p>Every layout is planned for small screens from the start.</p></div></li>
+      <li data-reveal data-delay="210"><span class="gico gico--violet"><i data-lucide="accessibility" class="h-5 w-5"></i></span><div><h3>Accessibility-minded</h3><p>Readable contrast, keyboard support and semantic structure.</p></div></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ Contact ============ -->
+<section id="contact" class="sec sec--contact">
+  <div class="wrap">
+    <div class="contact">
+      <div class="contact__bg" aria-hidden="true"><span></span><span></span><span></span></div>
+      <div class="contact__info">
+        <p class="eyebrow" data-reveal><span>07</span> Contact</p>
+        <h2 class="h2 h2--contact" data-split>Have an idea? <em>Let's build something amazing together<span class="pd">.</span></em></h2>
+        <p class="lede" data-reveal>Have a product that needs a sharper interface, or a design that needs to become production code? I'd be glad to hear about it.</p>
+        <ul class="ctiles" data-reveal>
+          <li class="ctile">
+            <a href="mailto:yem.yem.razeen@gmail.com" class="ctile__a"><span class="gico gico--violet"><i data-lucide="mail" class="h-5 w-5"></i></span><span><span class="ctile__k">Email</span><span class="ctile__v">yem.yem.razeen@gmail.com</span></span></a>
+            <button type="button" class="ctile__copy" data-copy="yem.yem.razeen@gmail.com" aria-label="Copy email address"><i data-lucide="copy" class="h-4 w-4"></i><span data-copy-label class="sr-only">Copy</span></button>
+          </li>
+          <li class="ctile"><a href="https://wa.me/918124140054" target="_blank" rel="noopener" class="ctile__a"><span class="gico gico--green"><i data-lucide="brand-whatsapp" class="h-5 w-5"></i></span><span><span class="ctile__k">WhatsApp</span><span class="ctile__v">+91 81241 40054</span></span></a><i data-lucide="arrow-up-right" class="ctile__go h-4 w-4"></i></li>
+          <li class="ctile"><a href="tel:+918124140054" class="ctile__a"><span class="gico gico--peach"><i data-lucide="phone" class="h-5 w-5"></i></span><span><span class="ctile__k">Phone</span><span class="ctile__v">+91 81241 40054</span></span></a><i data-lucide="arrow-up-right" class="ctile__go h-4 w-4"></i></li>
+        </ul>
+        <div class="contact__more" data-reveal>
+          <span class="hero__loc"><i data-lucide="map-pin" class="h-4 w-4"></i> Chennai, Tamil Nadu, India</span>
+          <a href="assets/resume/Resume-Ahamed-Razeen.pdf" download class="btn btn--glass"><i data-lucide="file-text" class="h-4 w-4"></i> Résumé</a>
+        </div>
+        <div class="contact__social" data-reveal>
+          <p class="contact__social-k">Find me on</p>
+          <ul class="socials" aria-label="Social links">
+            <li><a href="https://www.linkedin.com/in/ahamed-razeen-00747114a/" target="_blank" rel="noopener" class="soc" aria-label="LinkedIn"><i data-lucide="brand-linkedin" class="h-[18px] w-[18px]"></i></a></li>
+            <li><a href="#github-url-needed" class="soc" aria-label="GitHub" data-social-todo="github"><i data-lucide="brand-github" class="h-[18px] w-[18px]"></i></a></li>
+            <li><a href="#instagram-url-needed" class="soc" aria-label="Instagram" data-social-todo="instagram"><i data-lucide="brand-instagram" class="h-[18px] w-[18px]"></i></a></li>
+            <li><a href="https://www.facebook.com/ahamed.razeen.56/" target="_blank" rel="noopener" class="soc" aria-label="Facebook"><i data-lucide="brand-facebook" class="h-[18px] w-[18px]"></i></a></li>
+            <li><a href="https://wa.me/918124140054" target="_blank" rel="noopener" class="soc" aria-label="WhatsApp"><i data-lucide="brand-whatsapp" class="h-[18px] w-[18px]"></i></a></li>
+            <li><a href="mailto:yem.yem.razeen@gmail.com" class="soc" aria-label="Email"><i data-lucide="mail" class="h-[18px] w-[18px]"></i></a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="contact__form" data-reveal data-delay="120">
+        <h3 class="font-display text-xl font-semibold">Send a message</h3>
+        <p class="mb-6 mt-1 text-sm text-ink-soft">Goes straight to my inbox. I usually reply within a day.</p>
+        <!-- Sending: uses sendmail.php on PHP hosting. To use EmailJS instead, fill in the keys below (see README → "Contact form"). -->
+        <form id="contact-form" class="contact-form" action="sendmail.php" method="post" data-endpoint="sendmail.php" data-to="yem.yem.razeen@gmail.com"
+              data-emailjs-service="YOUR_SERVICE_ID" data-emailjs-template="YOUR_TEMPLATE_ID" data-emailjs-key="YOUR_PUBLIC_KEY" data-emailjs-autoreply="YOUR_AUTOREPLY_TEMPLATE_ID" novalidate>
+          <div class="hp" aria-hidden="true"><label for="cf-company">Company</label><input id="cf-company" name="company" type="text" tabindex="-1" autocomplete="off"></div>
+          <div class="form-grid">
+            <div class="field">
+              <label for="cf-name" class="inp-label">Your name</label>
+              <input id="cf-name" name="name" type="text" autocomplete="name" required class="inp" placeholder="Jane Doe" aria-describedby="cf-name-err">
+              <p class="field__err" id="cf-name-err">Please enter your name.</p>
+            </div>
+            <div class="field">
+              <label for="cf-email" class="inp-label">Email address</label>
+              <input id="cf-email" name="email" type="email" autocomplete="email" required class="inp" placeholder="jane@company.com" aria-describedby="cf-email-err">
+              <p class="field__err" id="cf-email-err">Please enter a valid email address.</p>
+            </div>
+            <div class="field">
+              <label for="cf-phone" class="inp-label">Mobile number</label>
+              <input id="cf-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" required class="inp" placeholder="+91 98765 43210" pattern="[+]?[0-9 ()\-]{7,20}" data-phone aria-describedby="cf-phone-err">
+              <p class="field__err" id="cf-phone-err">Please enter a valid mobile number.</p>
+            </div>
+            <div class="field">
+              <label for="cf-subject" class="inp-label">Subject</label>
+              <input id="cf-subject" name="subject" type="text" required class="inp" placeholder="New website, UI design…" aria-describedby="cf-subject-err">
+              <p class="field__err" id="cf-subject-err">Please add a subject.</p>
+            </div>
+            <div class="field field--full">
+              <label for="cf-message" class="inp-label">Message</label>
+              <textarea id="cf-message" name="message" rows="5" required class="inp" placeholder="Tell me a little about your project and timeline." aria-describedby="cf-message-err"></textarea>
+              <p class="field__err" id="cf-message-err">Please add a short message.</p>
+            </div>
+          </div>
+          <div class="form-actions">
+            <button type="submit" class="btn btn--primary btn--lg btn--send" data-magnetic><span data-send-label>Send message</span><i data-lucide="send" class="h-4 w-4"></i><span class="btn__spin" aria-hidden="true"></span></button>
+            <p class="form-status" data-form-status role="status" aria-live="polite"></p>
+          </div>
+        </form>
+        <div class="form-done" data-form-done hidden tabindex="-1">
+          <svg class="form-done__tick" viewBox="0 0 52 52" aria-hidden="true"><circle cx="26" cy="26" r="24"/><path d="M15 27l7.5 7.5L37.5 19"/></svg>
+          <h4 class="form-done__title">Message sent</h4>
+          <p class="form-done__text" data-form-done-text>Thanks for reaching out. I'll get back to you soon.</p>
+          <button type="button" class="btn btn--glass" data-form-reset>Send another message</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="ftr">
+  <div class="wrap">
+    <div class="ftr__top">
+      <div>
+        <img src="assets/img/brand/razeen-logo.png" alt="Razeen" width="140" height="43" class="h-9 w-auto">
+        <p class="mt-4 max-w-xs text-sm text-ink-soft">Senior UI Developer | UI/UX Designer | Frontend Developer. Designing and building interfaces from Chennai, India.</p>
+        <ul class="socials socials--sm mt-5" aria-label="Social links">
+          <li><a href="https://www.linkedin.com/in/ahamed-razeen-00747114a/" target="_blank" rel="noopener" class="soc" aria-label="LinkedIn"><i data-lucide="brand-linkedin" class="h-4 w-4"></i></a></li>
+          <li><a href="#github-url-needed" class="soc" aria-label="GitHub" data-social-todo="github"><i data-lucide="brand-github" class="h-4 w-4"></i></a></li>
+          <li><a href="#instagram-url-needed" class="soc" aria-label="Instagram" data-social-todo="instagram"><i data-lucide="brand-instagram" class="h-4 w-4"></i></a></li>
+          <li><a href="https://www.facebook.com/ahamed.razeen.56/" target="_blank" rel="noopener" class="soc" aria-label="Facebook"><i data-lucide="brand-facebook" class="h-4 w-4"></i></a></li>
+          <li><a href="https://wa.me/918124140054" target="_blank" rel="noopener" class="soc" aria-label="WhatsApp"><i data-lucide="brand-whatsapp" class="h-4 w-4"></i></a></li>
+          <li><a href="mailto:yem.yem.razeen@gmail.com" class="soc" aria-label="Email"><i data-lucide="mail" class="h-4 w-4"></i></a></li>
+        </ul>
+      </div>
+      <div><h3 class="ftr__h">Navigate</h3><ul class="ftr__ul"><li><a href="#about">About</a></li><li><a href="#services">Services</a></li><li><a href="#skills">Skills</a></li><li><a href="#experience">Experience</a></li><li><a href="#projects">Work</a></li><li><a href="#contact">Contact</a></li></ul></div>
+      <div><h3 class="ftr__h">Services</h3><ul class="ftr__ul"><li>UI/UX Design</li><li>Website Design</li><li>Frontend Development</li><li>React Development</li></ul></div>
+      <div><h3 class="ftr__h">Connect</h3><ul class="ftr__ul"><li><a href="https://www.linkedin.com/in/ahamed-razeen-00747114a/" target="_blank" rel="noopener">LinkedIn</a></li><li><a href="https://wa.me/918124140054" target="_blank" rel="noopener">WhatsApp</a></li><li><a href="https://www.facebook.com/ahamed.razeen.56/" target="_blank" rel="noopener">Facebook</a></li><li><a href="mailto:yem.yem.razeen@gmail.com">Email</a></li><li><a href="assets/resume/Resume-Ahamed-Razeen.pdf" download>Résumé (PDF)</a></li></ul></div>
+    </div>
+    <div class="ftr__bottom">
+      <p>© <span data-year></span> Ahamed Razeen. All rights reserved.</p>
+      <a href="#top" class="font-medium hover:text-ink">Back to top ↑</a>
+    </div>
+  </div>
+</footer>
+
+<button type="button" class="to-top" data-to-top aria-label="Back to top"><i data-lucide="arrow-up" class="h-5 w-5"></i></button>
+
+<!-- Case-study modal -->
+<dialog id="project-modal" class="dlg" aria-labelledby="pm-title">
+  <div class="dlg__box" data-modal-scroll>
+    <header class="dlg__head">
+      <div class="min-w-0">
+        <div class="flex flex-wrap items-center gap-2"><p class="tag tag--sky" data-slot="kind"></p><p class="dlg__count" data-slot="count"></p></div>
+        <h2 id="pm-title" class="dlg__title" data-slot="title"></h2>
+      </div>
+      <button type="button" class="menu-toggle !inline-grid shrink-0" data-modal-close aria-label="Close"><i data-lucide="x" class="h-5 w-5"></i></button>
+    </header>
+    <div class="dlg__body" data-modal-body>
+      <div class="dlg__media" data-slot="media">
+        <div class="dlg__shot"><img data-slot="img" alt="" src="assets/img/projects/123paystubs-website.jpg"></div>
+      </div>
+      <div class="dlg__info">
+        <p class="dlg__summary" data-slot="summary"></p>
+        <ul class="ptags" data-slot="tags"></ul>
+        <dl class="dlg__dl">
+          <div><dt><i data-lucide="target" class="h-4 w-4"></i>Objective</dt><dd data-slot="objective"></dd></div>
+          <div><dt><i data-lucide="sparkles" class="h-4 w-4"></i>Key highlights</dt><dd><ul class="dlg__list" data-slot="highlights"></ul></dd></div>
+          <div><dt><i data-lucide="user-round" class="h-4 w-4"></i>My role</dt><dd data-slot="role"></dd></div>
+          <div><dt><i data-lucide="layers" class="h-4 w-4"></i>Technologies</dt><dd data-slot="tools"></dd></div>
+        </dl>
+      </div>
+    </div>
+    <footer class="dlg__foot">
+      <button type="button" class="btn btn--glass" data-modal-step="-1"><i data-lucide="arrow-left" class="h-4 w-4"></i><span class="hidden sm:inline">Previous</span><span class="sr-only sm:hidden">Previous project</span></button>
+      <a data-slot="link" href="#" target="_blank" rel="noopener" class="btn btn--primary"><span data-slot="link-label">Visit</span> <i data-lucide="external-link" class="h-4 w-4"></i></a>
+      <button type="button" class="btn btn--glass" data-modal-step="1"><span class="hidden sm:inline">Next</span><span class="sr-only sm:hidden">Next project</span><i data-lucide="arrow-right" class="h-4 w-4"></i></button>
+    </footer>
+  </div>
+</dialog>
+<script type="application/json" id="project-data">[{"id": "123paystubs-website", "title": "123PayStubs", "kind": "Marketing website", "cat": "web", "img": "123paystubs-website.jpg", "tall": true, "accent": "sky", "link": "https://www.123paystubs.com/", "link_label": "Visit live site", "summary": "A conversion-focused website for an online paystub generator, built around one simple promise: create a paystub in three steps.", "objective": "Explain an online payroll tool to employers and sole proprietors and guide visitors to create their first paystub.", "highlights": ["Hero with a clear Enter, Preview, Download flow", "Audience sections for employers and sole proprietors", "Feature, review and FAQ sections that answer questions before sign-up"], "imgSrc": "assets/img/projects/123paystubs-website.jpg", "role": "Designed and built the marketing website, as Web Designer at SPAN Technology Services.", "tools": {"placeholder": true, "text": "Add the tools and tech used"}, "tags": ["Hero & CTA", "Audience sections", "FAQ"], "catLabel": "Website"}, {"id": "123paystubs-generator", "title": "Paystub Generator", "kind": "Web application", "cat": "app", "img": "123paystubs-paystub-generator.jpg", "accent": "lavender", "link": "https://secure.123paystubs.com/create-paystub", "link_label": "Open application", "summary": "The 123PayStubs app form that turns company, employee and earnings details into a ready-to-download paystub.", "objective": "Make a data-heavy payroll form feel manageable for people who aren't accountants.", "highlights": ["Three-step progress indicator across the top", "Grouped sections for company, employee and earnings", "Running totals for gross pay, deductions and net pay"], "imgSrc": "assets/img/projects/123paystubs-paystub-generator.jpg", "role": "Designed and built the web-application screens, as Web Designer at SPAN Technology Services.", "tools": {"placeholder": true, "text": "Add the tools and tech used"}, "tags": ["Multi-step form", "Data entry", "Live totals"], "catLabel": "Web app"}, {"id": "123paystubs-mobile", "title": "123PayStubs for Android", "kind": "Mobile app UI", "cat": "mobile", "img": "123paystubs-mobile-app.jpg", "accent": "mint", "link": "https://play.google.com/store/apps/details?id=com.span.se123paystubs&hl=en", "link_label": "View on Google Play", "summary": "Android screens that bring the paystub workflow to mobile, from sign-in to withholding details.", "objective": "Fit a multi-step payroll workflow onto a small screen without losing clarity.", "highlights": ["Sign-in with Google or email", "Step header: Basic Info, Withholding, Earnings", "Large touch targets and a persistent Save & Continue action"], "imgSrc": "assets/img/projects/123paystubs-mobile-app.jpg", "role": "Designed the Android app interface, as Web Designer at SPAN Technology Services.", "tools": {"placeholder": true, "text": "Add the tools and tech used"}, "tags": ["Android", "Multi-step flow", "Sign-in"], "catLabel": "Mobile"}, {"id": "form941", "title": "Form 941 Generator", "kind": "Marketing website", "cat": "web", "img": "form941-generator-website.jpg", "tall": true, "accent": "peach", "link": "https://www.form941generator.com/", "link_label": "Visit live site", "summary": "A landing site for e-filing IRS Form 941, organised around deadlines and quick action.", "objective": "Help employers understand Form 941 and file before each quarterly deadline.", "highlights": ["Bold hero with a form preview and e-file call to action", "Quarterly due-date cards for at-a-glance deadlines", "Deadline banner that keeps the next due date in view"], "imgSrc": "assets/img/projects/form941-generator-website.jpg", "role": "Designed and built the marketing website, as Web Designer at SPAN Technology Services.", "tools": {"placeholder": true, "text": "Add the tools and tech used"}, "tags": ["Landing page", "Deadline UI", "E-file CTA"], "catLabel": "Website"}, {"id": "paywow-website", "title": "PayWow", "kind": "Payroll website", "cat": "web", "img": "paywow-payroll-website.jpg", "tall": true, "accent": "aqua", "summary": "A friendly, illustration-led website for a one-stop payroll solution for employers.", "objective": "Present payroll services clearly and guide employers toward the right plan.", "highlights": ["Illustrated hero introducing a one-stop payroll solution", "Industry-specific solution selector", "Three-tier pricing cards and a switch-to sign-up form"], "imgSrc": "assets/img/projects/paywow-payroll-website.jpg", "role": "Designed and built the marketing website, as Web Designer at SPAN Technology Services.", "tools": {"placeholder": true, "text": "Add the tools and tech used"}, "tags": ["Illustration-led", "Pricing", "Sign-up"], "catLabel": "Website"}, {"id": "paywow-crm", "title": "PayWow Client Workspace", "kind": "Web application", "cat": "app", "img": "paywow-crm-dashboard.jpg", "accent": "pink", "summary": "A client-management screen for payroll teams: client details, collaborators, call notes and follow-ups in one view.", "objective": "Let support teams see a client's full context and log follow-ups without switching screens.", "highlights": ["Client summary with a collaborator panel", "Tabbed activity for call notes, payroll and business info", "Follow-up form with status, assignee and date pickers"], "imgSrc": "assets/img/projects/paywow-crm-dashboard.jpg", "role": "Designed and built the web-application screens, as Web Designer at SPAN Technology Services.", "tools": {"placeholder": true, "text": "Add the tools and tech used"}, "tags": ["Dashboard", "Tabs", "Forms"], "catLabel": "Web app"}, {"id": "express-paystub", "title": "Express PayStub", "kind": "Landing page", "cat": "web", "img": "express-paystub-website.jpg", "tall": true, "accent": "sky", "summary": "A clean landing page for an online paystub generator, with a step guide, features, FAQs and pricing.", "objective": "Get visitors from first impression to their first paystub with as little reading as possible.", "highlights": ["Hero with a document preview and a single primary action", "Three-step guide and a six-feature grid", "FAQ accordion and pricing call-out"], "imgSrc": "assets/img/projects/express-paystub-website.jpg", "role": "Designed and built the marketing website, as Web Designer at SPAN Technology Services.", "tools": {"placeholder": true, "text": "Add the tools and tech used"}, "tags": ["Landing page", "Step guide", "FAQ"], "catLabel": "Website"}, {"id": "vr-designs", "title": "VR Designs", "kind": "Sign-up experience", "cat": "web", "img": "vr-designs-signup.jpg", "accent": "mint", "summary": "A split-screen sign-up page that pairs a welcoming illustration with a short, focused form.", "objective": "Make account creation feel welcoming and quick.", "highlights": ["Illustrated welcome panel with a testimonial", "Labelled form fields with supporting icons", "One high-contrast primary action"], "imgSrc": "assets/img/projects/vr-designs-signup.jpg", "role": {"placeholder": true, "text": "Add your role on this project (e.g. UI design, HTML/CSS build)"}, "tools": {"placeholder": true, "text": "Add the tools and tech used"}, "tags": ["Sign-up form", "Split screen", "Illustration"], "catLabel": "Website"}, {"id": "tiffin-ready", "title": "Tiffin Ready", "kind": "Mobile app UI", "cat": "mobile", "img": "tiffin-ready-app.jpg", "accent": "peach", "link": "https://play.google.com/store/apps/details?id=com.spanenterprises.spanact&hl=en", "link_label": "View on Google Play", "summary": "A meal-booking app with a booking-deadline countdown, a confirmation state and booking history.", "objective": "Help users book meals before the cut-off and see the status of every booking.", "highlights": ["Date strip and booking-deadline countdown", "Clear approved-booking confirmation screen", "Booking history with colour-coded status"], "imgSrc": "assets/img/projects/tiffin-ready-app.jpg", "role": {"placeholder": true, "text": "Add your role on this project (e.g. UI design, HTML/CSS build)"}, "tools": {"placeholder": true, "text": "Add the tools and tech used"}, "tags": ["Android", "Booking flow", "Status states"], "catLabel": "Mobile"}]</script>
+</body>
+</html>

@@ -1,0 +1,16 @@
+{
+  "name": "portfolio-variation-4",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Ahamed Razeen \u2014 premium creative portfolio (HTML, Tailwind CSS 3.4, Vanilla JS, GSAP)",
+  "scripts": {
+    "build": "tailwindcss -i assets/css/input.css -o assets/css/styles.css --minify && node scripts/build-icons.mjs && node scripts/vendor.mjs",
+    "dev": "tailwindcss -i assets/css/input.css -o assets/css/styles.css --watch",
+    "serve": "npx --yes serve ."
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.4.17",
+    "lucide": "^1.94.0",
+    "gsap": "^3.15.1"
+  }
+}
